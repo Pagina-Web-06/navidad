@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Feliz Navidad, compañeros · Nuestra clase</title>
+  <meta name="description" content="Un regalo hecho con cariño para mis compañeros de clase: nuestros recuerdos, una carta y muchos deseos para esta Navidad.">
+  <meta name="theme-color" content="#06130f">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Feliz Navidad, compañeros · Nuestra clase">
+  <meta property="og:description" content="24 recuerdos, una carta y todos mis deseos para la mejor clase.">
+  <meta property="og:image" content="assets/og-navidad.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+
+  <!-- Iconos reutilizables -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13" stroke-width="2.6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/></symbol>
+    <symbol id="i-heart-solid" viewBox="0 0 24 24"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 1 0-7.4 7.4l1.4 1.4L12 21l7.4-6.6 1.4-1.4a5.2 5.2 0 0 0 0-7.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-star-solid" viewBox="0 0 24 24"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2 6.4 20.3l1.2-6.3L3 9.6l6.3-.8L12 3Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2.5c.9 5.6 3.4 8.1 9 9-5.6.9-8.1 3.4-9 9-.9-5.6-3.4-8.1-9-9 5.6-.9 8.1-3.4 9-9Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.4 6.8l17.2 10.4M20.6 6.8 3.4 17.2M12 5.2 9.6 2.8M12 5.2l2.4-2.4M12 18.8l-2.4 2.4M12 18.8l2.4 2.4M4.7 9.6l-3.2.8M4.7 9.6l.9-3.2M19.3 14.4l3.2-.8M19.3 14.4l-.9 3.2M4.7 14.4l-3.2-.8M4.7 14.4l.9 3.2M19.3 9.6l3.2.8M19.3 9.6l-.9-3.2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-1.8a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.2"/><path d="M22 20v-1.8a4 4 0 0 0-3-3.8M16.5 4a3.2 3.2 0 0 1 0 6.2"/></symbol>
+    <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Fondo ambiental: degradados + nieve interactiva en canvas -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow"></div>
+    <canvas id="ambient-canvas"></canvas>
+  </div>
+
+  <!-- Cabecera fija -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container">
+      <a class="brand" href="#inicio" aria-label="Compañeros de clase, ir al inicio">
+        <img class="brand__mark" src="assets/favicon.svg" width="40" height="40" alt="" decoding="async">
+        <span class="brand__text">
+          <strong>Compañeros</strong>
+          <span>de clase · Navidad 2026</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link is-active" href="#inicio" data-nav="inicio" aria-current="location">Inicio</a>
+        <a class="nav__link" href="#recuerdos" data-nav="recuerdos">Recuerdos</a>
+        <a class="nav__link" href="#carta" data-nav="carta">Carta</a>
+        <a class="nav__link" href="#deseos" data-nav="deseos">Deseos</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="music-pill music-toggle" type="button" data-music-toggle aria-pressed="false" aria-label="Reproducir música navideña">
+          <span class="music-pill__icon" aria-hidden="true">
+            <svg class="icon icon--play"><use href="#i-play"></use></svg>
+            <svg class="icon icon--pause"><use href="#i-pause"></use></svg>
+          </span>
+          <span class="music-pill__label" data-music-label data-idle="Música" data-playing="Sonando">Música</span>
+          <span class="music-pill__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-haspopup="dialog" aria-controls="menu-dialog">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="site-header__progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Menú móvil -->
+  <dialog class="menu-dialog" id="menu-dialog" aria-label="Menú de navegación">
+    <div class="menu-dialog__inner">
+      <div class="menu-dialog__top">
+        <a class="brand" href="#inicio" data-menu-link aria-label="Compañeros de clase, ir al inicio">
+          <img class="brand__mark" src="assets/favicon.svg" width="40" height="40" alt="" decoding="async">
+          <span class="brand__text"><strong>Compañeros</strong><span>de clase · Navidad 2026</span></span>
+        </a>
+        <button class="icon-btn" id="menu-close" type="button" aria-label="Cerrar menú">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <nav class="menu-dialog__nav" aria-label="Navegación móvil">
+        <a class="menu-link is-active" href="#inicio" data-nav="inicio" data-menu-link>
+          <span class="menu-link__num">01</span><span class="menu-link__label">Inicio</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="menu-link" href="#recuerdos" data-nav="recuerdos" data-menu-link>
+          <span class="menu-link__num">02</span><span class="menu-link__label">Recuerdos</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="menu-link" href="#carta" data-nav="carta" data-menu-link>
+          <span class="menu-link__num">03</span><span class="menu-link__label">Carta</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="menu-link" href="#deseos" data-nav="deseos" data-menu-link>
+          <span class="menu-link__num">04</span><span class="menu-link__label">Deseos</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+      </nav>
+
+      <div class="menu-dialog__foot">
+        <p>¿Nos ponemos navideños?</p>
+        <button class="btn btn--primary music-toggle" type="button" data-music-toggle aria-pressed="false" aria-label="Reproducir música navideña">
+          <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
+          <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
+          <span data-music-label data-idle="Poner música" data-playing="Pausar música">Poner música</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="contenido">
+
+    <!-- 01 · Hero -->
+    <section class="hero" id="inicio" data-spy="inicio" aria-labelledby="hero-title">
+      <div class="hero__spotlight" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title" data-reveal style="--d:70ms">
+            <span class="hero__line hero__line--accent"><em>Feliz Navidad 2026, compañeros.</em></span>
+          </h1>
+          <p class="hero__lead" data-reveal style="--d:160ms">
+            Gracias por las risas, los proyectos interminables y las tardes que se hicieron cortas. Ojalá esta Navidad nos encuentre cerca y el próximo año nos traiga mil historias más que contar.
+          </p>
+        </div>
+
+        <div class="hero__visual" data-reveal style="--d:140ms">
+          <button class="gift-scene" id="gift-scene" type="button" aria-pressed="false" aria-label="Regalo de Navidad: abrir o cerrar">
+            <span class="gift-scene__aura" aria-hidden="true"></span>
+            <span class="gift-scene__ring gift-scene__ring--a" aria-hidden="true"></span>
+            <span class="gift-scene__ring gift-scene__ring--b" aria-hidden="true"></span>
+            <span class="gift-float gift-float--one" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+            <span class="gift-float gift-float--two" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+            <span class="gift-float gift-float--three" aria-hidden="true"><svg class="icon"><use href="#i-snow"></use></svg></span>
+            <span class="gift-scene__shadow" aria-hidden="true"></span>
+
+            <span class="gift3d-wrap" aria-hidden="true">
+              <span class="gift3d">
+                <span class="gift3d__star">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="gift-star-gradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#fff3d6"/><stop offset=".52" stop-color="#f4c97a"/><stop offset="1" stop-color="#ff7c66"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M50 2c3.6 25.5 12.5 42.4 48 48-35.5 5.6-44.4 22.5-48 48-3.6-25.5-12.5-42.4-48-48 35.5-5.6 44.4-22.5 48-48Z" fill="url(#gift-star-gradient)"/>
+                    <circle cx="84" cy="18" r="4" fill="#ffd9a0"/>
+                    <circle cx="16" cy="82" r="3" fill="#79e7c0"/>
+                  </svg>
+                </span>
+
+                <span class="gift3d__box">
+                  <span class="g-face g-face--front"></span>
+                  <span class="g-face g-face--back"></span>
+                  <span class="g-face g-face--right"></span>
+                  <span class="g-face g-face--left"></span>
+                  <span class="g-face g-face--top"></span>
+                  <span class="g-face g-face--bottom"></span>
+                </span>
+
+                <span class="gift3d__lid">
+                  <span class="g-face g-face--lid-top"></span>
+                  <span class="g-face g-face--lid-front"></span>
+                  <span class="g-face g-face--lid-back"></span>
+                  <span class="g-face g-face--lid-right"></span>
+                  <span class="g-face g-face--lid-left"></span>
+                  <span class="gift3d__bow"><span class="gift3d__bow-knot"></span></span>
+                </span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta de mensajes: se queda fija y avanza en horizontal mientras bajas -->
+    <section class="ticker-stage" id="cinta" data-hscroll="center" aria-label="Mensajes navideños">
+      <div class="ticker__sticky" data-hscroll-sticky>
+        <p class="eyebrow ticker__eyebrow" aria-hidden="true"><span class="eyebrow__dot"></span>Mensajes para esta Navidad</p>
+        <div class="ticker__viewport" data-hscroll-viewport aria-hidden="true">
+          <div class="ticker__track" data-hscroll-track>
+            <div class="ticker__item">
+              <span class="ticker__word">Feliz Navidad</span>
+              <span class="ticker__desc">Que esta Navidad llene tu casa de luz, abrazos y risas, y que nunca te falte la compañía de quienes quieres.</span>
+            </div>
+            <svg class="ticker__star ticker__star--gold" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+            <div class="ticker__item ticker__item--outline">
+              <span class="ticker__word">Próspero Año Nuevo</span>
+              <span class="ticker__desc">Que el año que viene traiga nuevos sueños, metas cumplidas y motivos de sobra para seguir creciendo.</span>
+            </div>
+            <svg class="ticker__star ticker__star--coral" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+            <div class="ticker__item">
+              <span class="ticker__word">Gracias por tanto</span>
+              <span class="ticker__desc">Por las risas, el equipo y los recreos que hicieron de este año algo imposible de olvidar.</span>
+            </div>
+            <svg class="ticker__star ticker__star--mint" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+            <div class="ticker__item ticker__item--outline">
+              <span class="ticker__word">Nos vemos pronto</span>
+              <span class="ticker__desc">Porque esta clase no se despide: solo se guarda un rato hasta el próximo reencuentro.</span>
+            </div>
+          </div>
+        </div>
+        <p class="sr-only">Feliz Navidad: que esta Navidad llene tu casa de luz, abrazos y risas. Próspero Año Nuevo: que el año que viene traiga nuevos sueños y metas cumplidas. Gracias por tanto: por las risas, el equipo y los recreos de este año. Nos vemos pronto: porque esta clase siempre encuentra una excusa para volver a reunirse.</p>
+      </div>
+    </section>
+
+    <!-- 02 · Recuerdos -->
+    <div class="memories" id="recuerdos" data-spy="recuerdos">
+
+      <section class="section memories__intro" aria-labelledby="recuerdos-title">
+        <div class="container">
+          <div class="section-head">
+            <div data-reveal>
+              <h2 class="section-title" id="recuerdos-title">Momentos que brillan más que las luces.</h2>
+            </div>
+            <div class="section-head__aside" data-reveal style="--d:120ms">
+              <p class="lead">Estas fotos son solo una muestra de todo lo que vivimos en exposiciones, prácticas, recreos y el orgullo de llegar juntos hasta aquí. Cada una guarda una historia que vale la pena volver a mirar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Carpeta Grupo: el título y la fila avanzan juntos en horizontal mientras bajas -->
+      <section class="section--group" id="grupo" aria-labelledby="grupo-title">
+        <div class="group-stage" data-hscroll="edges">
+          <div class="group-sticky" data-hscroll-sticky>
+            <header class="collection-head group-head container">
+              <div>
+                <p class="folder-chip folder-chip--gold group-head__chip"><span class="folder-chip__dot" aria-hidden="true"></span>Carpeta Grupo</p>
+                <h3 class="collection-title" id="grupo-title"><em>El grupo entero, siempre juntos.</em></h3>
+              </div>
+            </header>
+            <div class="group-carousel" id="group-carousel" role="region" aria-roledescription="galería horizontal" aria-label="Fotografías del grupo" data-hscroll-viewport>
+              <div class="group-track" id="group-track" data-hscroll-track>
+                <!-- Tarjetas generadas por JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Carpeta Compañeros -->
+      <section class="section section--class" id="companeros" aria-labelledby="companeros-title">
+        <div class="container">
+          <header class="collection-head collection-head--class">
+            <div data-reveal>
+              <h3 class="collection-title" id="companeros-title">Así se veía <em>nuestra clase.</em></h3>
+              <p class="collection-sub">Exposiciones, prácticas, graduación y todo lo que pasó entre clase y clase.</p>
+            </div>
+          </header>
+
+          <div class="photo-grid" id="class-grid" aria-label="Galería de fotos de compañeros en clase">
+            <!-- Tarjetas generadas por JS -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 03 · Carta (acordeón) -->
+    <section class="letter" id="carta" data-spy="carta" aria-labelledby="carta-title">
+      <div class="container letter__inner">
+        <div class="letter__intro">
+          <h2 class="section-title letter__title" id="carta-title" data-reveal style="--d:70ms">Lo que nunca nos decimos <em>en clase.</em></h2>
+          <p class="lead letter__lead" data-reveal style="--d:140ms">No hace falta un regalo caro para decir "gracias". Estas son las cosas que quiero que sepas antes de que termine el año.</p>
+
+          <div class="letter__meta" data-reveal style="--d:200ms">
+            <div class="letter__stamp" aria-hidden="true">
+              <span class="letter__stamp-top">Navidad</span>
+              <svg class="icon"><use href="#i-sparkle"></use></svg>
+              <span class="letter__stamp-year">2026</span>
+              <span class="letter__stamp-bottom">Para mi clase</span>
+            </div>
+            <p class="letter__sign">Con cariño,<br><span>alguien que guarda cada recuerdo.</span></p>
+          </div>
+        </div>
+
+        <div class="accordion" id="letter-accordion" data-accordion>
+          <article class="accordion__item is-open" data-reveal>
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" id="acc-trigger-1" type="button" aria-expanded="true" aria-controls="acc-panel-1">
+                <span class="accordion__num" aria-hidden="true">01</span>
+                <span class="accordion__label">Gracias por hacerme reír</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="acc-panel-1" role="region" aria-labelledby="acc-trigger-1">
+              <div class="accordion__content">
+                <div class="accordion__content-inner">
+                  <p>Por las bromas que llegaban justo cuando más las necesitaba, por las risas que no nos dejaban escuchar al profe y por esos chistes internos que solo nosotros entendemos. Contigo, hasta los días más largos se pasaban más rápido.</p>
+                  <p class="accordion__quote">Gracias por tanto, aunque no siempre lo diga.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion__item" data-reveal style="--d:60ms">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" id="acc-trigger-2" type="button" aria-expanded="false" aria-controls="acc-panel-2">
+                <span class="accordion__num" aria-hidden="true">02</span>
+                <span class="accordion__label">Gracias por el equipo</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="acc-panel-2" role="region" aria-labelledby="acc-trigger-2" aria-hidden="true" inert>
+              <div class="accordion__content">
+                <div class="accordion__content-inner">
+                  <p>En cada exposición, práctica y proyecto aprendimos que las mejores ideas nacen cuando nadie se queda atrás. Gracias por aportar, escuchar y empujar cuando el código no quería correr (o cuando la expo era mañana).</p>
+                  <p class="accordion__quote">Nadie se queda atrás.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion__item" data-reveal style="--d:120ms">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" id="acc-trigger-3" type="button" aria-expanded="false" aria-controls="acc-panel-3">
+                <span class="accordion__num" aria-hidden="true">03</span>
+                <span class="accordion__label">Gracias por lo simple</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="acc-panel-3" role="region" aria-labelledby="acc-trigger-3" aria-hidden="true" inert>
+              <div class="accordion__content">
+                <div class="accordion__content-inner">
+                  <p>Por los recreos, las risas en el pasillo, los apuntes prestados y las fotos que hoy nos recuerdan lo bien que la pasábamos. Esos instantes pequeños son los que de verdad se quedan.</p>
+                  <p class="accordion__quote">Lo simple es lo que se queda.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion__item" data-reveal style="--d:180ms">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" id="acc-trigger-4" type="button" aria-expanded="false" aria-controls="acc-panel-4">
+                <span class="accordion__num" aria-hidden="true">04</span>
+                <span class="accordion__label">Lo que te deseo</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="acc-panel-4" role="region" aria-labelledby="acc-trigger-4" aria-hidden="true" inert>
+              <div class="accordion__content">
+                <div class="accordion__content-inner">
+                  <p>Que nunca te falten sueños por cumplir ni personas que te acompañen a lograrlos. Que la salud te sostenga, que el esfuerzo te abra puertas y que nunca olvides lo mucho que vales.</p>
+                  <p class="accordion__quote">Te lo mereces todo.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion__item" data-reveal style="--d:240ms">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" id="acc-trigger-5" type="button" aria-expanded="false" aria-controls="acc-panel-5">
+                <span class="accordion__num" aria-hidden="true">05</span>
+                <span class="accordion__label">Nos vemos pronto</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="acc-panel-5" role="region" aria-labelledby="acc-trigger-5" aria-hidden="true" inert>
+              <div class="accordion__content">
+                <div class="accordion__content-inner">
+                  <p>Los caminos se separan y la vida nos pone retos nuevos. Pero pase lo que pase, ojalá siempre encontremos un motivo para volver a encontrarnos, reírnos y brindar por esta clase.</p>
+                  <p class="accordion__quote">Hasta el próximo año.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Deseos y cierre -->
+    <section class="wishes" id="deseos" data-spy="deseos" aria-labelledby="deseos-title">
+      <div class="container">
+        <header class="wishes__head">
+          <div data-reveal>
+            <h2 class="section-title" id="deseos-title">Que el próximo año nos encuentre <em>más cerca.</em></h2>
+          </div>
+          <p class="lead wishes__lead" data-reveal style="--d:100ms">No puedo envolver todo lo que te deseo, así que lo dejo aquí en tres deseos grandes para todos los que hicieron de esta clase algo especial.</p>
+        </header>
+
+        <ul class="wish-grid">
+          <li class="wish-card" data-reveal>
+            <div class="wish-card__head">
+              <span class="wish-card__icon wish-card__icon--coral"><svg class="icon" aria-hidden="true"><use href="#i-heart-solid"></use></svg></span>
+              <span class="wish-card__num" aria-hidden="true">01</span>
+              <p class="wish-card__tag">Salud</p>
+            </div>
+            <div class="wish-card__body">
+              <h3 class="wish-card__title">Que la salud los acompañe</h3>
+              <p class="wish-card__text">Para seguir brindando, viajando, bailando y celebrando cada meta cumplida. Lo demás se construye sobre eso.</p>
+            </div>
+          </li>
+          <li class="wish-card" data-reveal style="--d:90ms">
+            <div class="wish-card__head">
+              <span class="wish-card__icon wish-card__icon--gold"><svg class="icon" aria-hidden="true"><use href="#i-star-solid"></use></svg></span>
+              <span class="wish-card__num" aria-hidden="true">02</span>
+              <p class="wish-card__tag">Sueños</p>
+            </div>
+            <div class="wish-card__body">
+              <h3 class="wish-card__title">Que los sueños se les den</h3>
+              <p class="wish-card__text">Que todo lo que aprendimos te abra la puerta grande y te dé el valor de intentarlo, incluso cuando el camino se ponga difícil.</p>
+            </div>
+          </li>
+          <li class="wish-card" data-reveal style="--d:180ms">
+            <div class="wish-card__head">
+              <span class="wish-card__icon wish-card__icon--mint"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
+              <span class="wish-card__num" aria-hidden="true">03</span>
+              <p class="wish-card__tag">Reencuentros</p>
+            </div>
+            <div class="wish-card__body">
+              <h3 class="wish-card__title">Que nunca falten reencuentros</h3>
+              <p class="wish-card__text">Porque esta clase no cabe en una foto: se queda con nosotros. Ojalá siempre tengamos una excusa para volver a vernos.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="closing" data-reveal>
+          <span class="closing__watermark" aria-hidden="true">Feliz Navidad</span>
+          <svg class="closing__ornament" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+          <p class="closing__kicker">Y que nunca nos falte...</p>
+          <p class="closing__title">Una excusa para <em>volver a celebrar.</em></p>
+          <p class="closing__text">Feliz Navidad, compañeros. Gracias por hacer de esta etapa una de las mejores historias.</p>
+          <div class="closing__actions">
+            <a class="btn btn--ghost" href="#inicio">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+              <span>Volver arriba</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container site-footer__inner">
+          <a class="brand brand--footer" href="#inicio" aria-label="Compañeros de clase, volver al inicio">
+            <img class="brand__mark" src="assets/favicon.svg" width="36" height="36" alt="" decoding="async">
+            <span class="brand__text"><strong>Compañeros</strong><span>de clase · Navidad 2026</span></span>
+          </a>
+          <p class="site-footer__note">Hecho con cariño para mis compañeros de clase.</p>
+          <p class="site-footer__year">Navidad <span>2026</span></p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Visor de fotos -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__shell">
+      <header class="lightbox__top">
+        <div class="lightbox__meta">
+          <span class="lightbox__folder" id="lightbox-folder">Grupo</span>
+          <span class="lightbox__category" id="lightbox-category">Recuerdos</span>
+        </div>
+        <span class="lightbox__count" id="lightbox-count" aria-hidden="true">01 / 07</span>
+        <button class="icon-btn icon-btn--light" id="lightbox-close" type="button" aria-label="Cerrar visor de fotos">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+
+      <div class="lightbox__body" id="lightbox-body">
+        <figure class="lightbox__figure">
+          <div class="lightbox__frame" id="lightbox-frame">
+            <img class="lightbox__img" id="lightbox-img" alt="" width="1200" height="800" decoding="async">
+            <span class="lightbox__loader" aria-hidden="true"></span>
+            <span class="lightbox__error" id="lightbox-error" hidden>No se pudo cargar esta foto. Inténtalo de nuevo.</span>
+          </div>
+          <figcaption class="lightbox__caption">
+            <h2 class="lightbox__title" id="lightbox-title"></h2>
+            <p class="lightbox__desc" id="lightbox-desc"></p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <footer class="lightbox__bottom">
+        <button class="icon-btn icon-btn--light" id="lightbox-prev" type="button" aria-label="Foto anterior">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+        </button>
+        <p class="lightbox__hint">Usa <kbd>←</kbd> <kbd>→</kbd> para navegar · <kbd>Esc</kbd> para cerrar</p>
+        <button class="icon-btn icon-btn--light" id="lightbox-next" type="button" aria-label="Siguiente foto">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">Activa JavaScript para ver la galería de recuerdos, abrir el regalo 3D y escuchar la música.</p>
+  </noscript>
+
+  <audio id="navidad-audio" preload="none" loop playsinline>
+    <source src="assets/audio/navidad.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
