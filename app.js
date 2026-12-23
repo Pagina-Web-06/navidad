@@ -428,22 +428,28 @@
       sync(false);
     }
 
-    function toggle() {
+    function start() {
       if (!audio) return;
       if (failed) {
         failed = false;
         audio.load();
         sync(false);
       }
+      if (!audio.paused) return;
+      const promise = audio.play();
+      if (promise && typeof promise.catch === 'function') {
+        promise.catch(error => {
+          // AbortError: el usuario pausó antes de que arrancara; no es un fallo real.
+          if (error && error.name === 'AbortError') return;
+          fail();
+        });
+      }
+    }
+
+    function toggle() {
+      if (!audio) return;
       if (audio.paused) {
-        const promise = audio.play();
-        if (promise && typeof promise.catch === 'function') {
-          promise.catch(error => {
-            // AbortError: el usuario pausó antes de que arrancara; no es un fallo real.
-            if (error && error.name === 'AbortError') return;
-            fail();
-          });
-        }
+        start();
       } else {
         audio.pause();
       }
@@ -453,10 +459,10 @@
       audio = $('#navidad-audio');
       buttons = $$('[data-music-toggle]');
       labels = $$('[data-music-label]');
-      if (!audio || !buttons.length) return;
+      if (!audio) return;
 
       audio.volume = 0.85;
-      buttons.forEach(button => button.addEventListener('click', toggle));
+      if (buttons.length) buttons.forEach(button => button.addEventListener('click', toggle));
       audio.addEventListener('play', () => { failed = false; sync(true); });
       audio.addEventListener('pause', () => sync(false));
       audio.addEventListener('ended', () => sync(false));
@@ -475,6 +481,65 @@
           navigator.mediaSession.setActionHandler('pause', () => audio.pause());
         } catch (error) { /* Media Session es opcional */ }
       }
+    }
+
+    return { init, start };
+  })();
+
+  /* ------------------------------------------------------------------------
+     5b. PORTADA DE ENTRADA
+     ------------------------------------------------------------------------ */
+  const Intro = (() => {
+    function init() {
+      const intro = $('#intro');
+      const enterBtn = $('#intro-enter');
+      if (!intro) {
+        document.documentElement.classList.remove('intro-open');
+        return;
+      }
+
+      const background = ['.skip-link', '.site-header', '#contenido', '.site-footer']
+        .map(selector => $(selector))
+        .filter(Boolean);
+      background.forEach(el => { try { el.inert = true; } catch (error) {} });
+      if (enterBtn && typeof enterBtn.focus === 'function') enterBtn.focus();
+
+      let done = false;
+      // La animación de la estrella dura 5 segundos; la música arranca justo al pulsar.
+      const STAR_MS = 5000;
+      const LEAVE_MS = 650;
+      function enter() {
+        if (done) return;
+        done = true;
+        AudioPlayer.start();
+        if (enterBtn && typeof enterBtn.blur === 'function') enterBtn.blur();
+        const finish = () => {
+          intro.hidden = true;
+          document.documentElement.classList.remove('intro-open');
+          background.forEach(el => { try { el.inert = false; } catch (error) {} });
+          UI.refreshMetrics();
+        };
+        if (prefersReduced()) {
+          finish();
+          return;
+        }
+        intro.classList.add('is-entering');
+        window.setTimeout(() => {
+          intro.classList.add('is-leaving');
+          window.setTimeout(finish, LEAVE_MS);
+        }, STAR_MS);
+      }
+
+      intro.addEventListener('click', event => {
+        event.preventDefault();
+        enter();
+      });
+      intro.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ' || event.key === 'Escape') {
+          event.preventDefault();
+          enter();
+        }
+      });
     }
 
     return { init };
@@ -1308,6 +1373,7 @@
   function init() {
     UI.init();
     AudioPlayer.init();
+    Intro.init();
     Reveal.init();
     Lightbox.init();
     Accordion.init();

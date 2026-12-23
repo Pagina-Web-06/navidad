@@ -21,9 +21,29 @@
   <link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-italic-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script>document.documentElement.classList.replace('no-js', 'js'); document.documentElement.classList.add('intro-open');</script>
 </head>
 <body>
+
+  <!-- Portada de entrada: se muestra primero y al pulsarla empieza el sitio con música -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title" aria-describedby="intro-text">
+    <div class="intro__inner">
+      <img class="intro__mark" src="assets/favicon.svg" width="64" height="64" alt="" decoding="async">
+      <p class="intro__eyebrow">Compañeros de clase · Navidad 2026</p>
+      <p class="intro__title" id="intro-title">Feliz Navidad, Compañeros</p>
+      <p class="intro__text" id="intro-text">Una sorpresa hecha con mucho cariño para recordar todo lo que vivimos este año y los momentos inolvidables del pasado.</p>
+      <button class="intro__enter" id="intro-enter" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+        <span>Abrir la sorpresa</span>
+      </button>
+    </div>
+    <!-- Animación de entrada con la estrella (aprox. 1 minuto) -->
+    <div class="intro__star" aria-hidden="true">
+      <span class="intro__star-glow"></span>
+      <span class="intro__star-orbit"></span>
+      <img class="intro__star-img" src="assets/favicon.svg" width="160" height="160" alt="" decoding="async">
+    </div>
+  </div>
 
   <!-- Iconos reutilizables -->
   <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -219,7 +239,7 @@
         <div class="container">
           <header class="collection-head collection-head--class">
             <div data-reveal>
-              <h3 class="collection-title" id="companeros-title"><em>Así se veía nuestra clase</em></h3>
+              <h3 class="collection-title" id="companeros-title"><em>Así se Veía Nuestra Clase</em></h3>
               <p class="collection-sub">Exposiciones, prácticas, graduación y todo lo que pasó entre clase y clase.</p>
             </div>
           </header>
@@ -235,7 +255,7 @@
     <section class="letter" id="carta" data-spy="carta" aria-labelledby="carta-title">
       <div class="container letter__inner">
         <div class="letter__intro">
-          <h2 class="section-title letter__title" id="carta-title" data-reveal style="--d:70ms">Lo que nunca nos decimos en clase</h2>
+          <h2 class="section-title letter__title" id="carta-title" data-reveal style="--d:70ms">Lo que Nunca nos Decimos en Clase</h2>
           <p class="lead letter__lead" data-reveal style="--d:140ms">No hace falta un regalo caro para decir "gracias". Estas son las cosas que quiero que sepas antes de que termine el año.</p>
 
           <div class="letter__meta" data-reveal style="--d:200ms">
@@ -348,9 +368,9 @@
       <div class="container">
         <header class="wishes__head">
           <div data-reveal>
-            <h2 class="section-title" id="deseos-title">Que el próximo año nos encuentre más cerca</h2>
+            <h2 class="section-title" id="deseos-title">Que el Próximo Año nos Encuentre más Cerca</h2>
           </div>
-          <p class="lead wishes__lead" data-reveal style="--d:100ms">No puedo envolver todo lo que te deseo, así que lo dejo aquí en tres deseos grandes para todos los que hicieron de esta clase algo especial.</p>
+          <p class="lead wishes__lead" data-reveal style="--d:100ms">No puedo envolver todo lo que les deseo, así que lo dejo aquí en tres deseos grandes para todos los que hicieron de esta clase algo especial.</p>
         </header>
 
         <ul class="wish-grid">
@@ -361,7 +381,7 @@
               <p class="wish-card__tag">Salud</p>
             </div>
             <div class="wish-card__body">
-              <h3 class="wish-card__title">Que la salud los acompañe</h3>
+              <h3 class="wish-card__title">Que la salud nos acompañe</h3>
               <p class="wish-card__text">Para seguir brindando, viajando, bailando y celebrando cada meta cumplida. Lo demás se construye sobre eso.</p>
             </div>
           </li>
@@ -372,7 +392,7 @@
               <p class="wish-card__tag">Sueños</p>
             </div>
             <div class="wish-card__body">
-              <h3 class="wish-card__title">Que los sueños se les den</h3>
+              <h3 class="wish-card__title">Que los sueños se nos den</h3>
               <p class="wish-card__text">Que todo lo que aprendimos te abra la puerta grande y te dé el valor de intentarlo, incluso cuando el camino se ponga difícil.</p>
             </div>
           </li>
@@ -384,7 +404,7 @@
             </div>
             <div class="wish-card__body">
               <h3 class="wish-card__title">Que nunca falten reencuentros</h3>
-              <p class="wish-card__text">Porque esta clase no cabe en una foto: se queda con nosotros. Ojalá siempre tengamos una excusa para volver a vernos.</p>
+              <p class="wish-card__text">Porque esta clase no cabe en una foto, se queda con nosotros. Ojalá siempre tengamos una excusa para volver a vernos.</p>
             </div>
           </li>
         </ul>
