@@ -133,127 +133,78 @@
 
   <main id="contenido">
 
-    <!-- 01 · Hero -->
-    <section class="hero" id="inicio" data-spy="inicio" aria-labelledby="hero-title">
+    <!-- 01 · Hero + cinta de mensajes: una sola pantalla; la cinta avanza en horizontal mientras bajas -->
+    <section class="hero ticker-stage" id="inicio" data-spy="inicio" data-hscroll="center" aria-labelledby="hero-title">
       <div class="hero__spotlight" aria-hidden="true"></div>
-      <div class="container hero__inner">
-        <div class="hero__copy">
-          <h1 class="hero__title" id="hero-title" data-reveal style="--d:70ms">
-            <span class="hero__line hero__line--accent"><em>Feliz Navidad</em></span>
-          </h1>
-          <p class="hero__lead" data-reveal style="--d:160ms">
-            Gracias por tantas risas, por aguantar juntos las clases interminables y por hacer que los días se nos pasaran volando. Ojalá estas navidad nos mantengan cerca y el año que entra nos regale más historias más para recordar.
-          </p>
-        </div>
-
-        <div class="hero__visual" data-reveal style="--d:140ms">
-          <button class="gift-scene" id="gift-scene" type="button" aria-pressed="false" aria-label="Regalo de Navidad: abrir o cerrar">
-            <span class="gift-scene__aura" aria-hidden="true"></span>
-            <span class="gift-scene__ring gift-scene__ring--a" aria-hidden="true"></span>
-            <span class="gift-scene__ring gift-scene__ring--b" aria-hidden="true"></span>
-            <span class="gift-float gift-float--one" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
-            <span class="gift-float gift-float--two" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
-            <span class="gift-float gift-float--three" aria-hidden="true"><svg class="icon"><use href="#i-snow"></use></svg></span>
-            <span class="gift-scene__shadow" aria-hidden="true"></span>
-
-            <span class="gift3d-wrap" aria-hidden="true">
-              <span class="gift3d">
-                <span class="gift3d__star">
-                  <svg viewBox="0 0 100 100" aria-hidden="true">
-                    <defs>
-                      <linearGradient id="gift-star-gradient" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0" stop-color="#fff3d6"/><stop offset=".52" stop-color="#f4c97a"/><stop offset="1" stop-color="#ff7c66"/>
-                      </linearGradient>
-                    </defs>
-                    <path d="M50 2c3.6 25.5 12.5 42.4 48 48-35.5 5.6-44.4 22.5-48 48-3.6-25.5-12.5-42.4-48-48 35.5-5.6 44.4-22.5 48-48Z" fill="url(#gift-star-gradient)"/>
-                    <circle cx="84" cy="18" r="4" fill="#ffd9a0"/>
-                    <circle cx="16" cy="82" r="3" fill="#79e7c0"/>
-                  </svg>
-                </span>
-
-                <span class="gift3d__box">
-                  <span class="g-face g-face--front"></span>
-                  <span class="g-face g-face--back"></span>
-                  <span class="g-face g-face--right"></span>
-                  <span class="g-face g-face--left"></span>
-                  <span class="g-face g-face--top"></span>
-                  <span class="g-face g-face--bottom"></span>
-                </span>
-
-                <span class="gift3d__lid">
-                  <span class="g-face g-face--lid-top"></span>
-                  <span class="g-face g-face--lid-front"></span>
-                  <span class="g-face g-face--lid-back"></span>
-                  <span class="g-face g-face--lid-right"></span>
-                  <span class="g-face g-face--lid-left"></span>
-                  <span class="gift3d__bow"><span class="gift3d__bow-knot"></span></span>
-                </span>
-              </span>
-            </span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cinta de mensajes: se queda fija y avanza en horizontal mientras bajas -->
-    <section class="ticker-stage" id="cinta" data-hscroll="center" aria-label="Mensajes navideños">
       <div class="ticker__sticky" data-hscroll-sticky>
-        <p class="eyebrow ticker__eyebrow" aria-hidden="true"><span class="eyebrow__dot"></span>Mensajes para esta Navidad</p>
-        <div class="ticker__viewport" data-hscroll-viewport aria-hidden="true">
-          <div class="ticker__track" data-hscroll-track>
-            
-            <div class="ticker__item">
-              <span class="ticker__word">Noches de Paz y Alegría</span>
-              <span class="ticker__desc">Que esta Navidad llene tu casa de luz, buenos abrazos y mucha risa, siempre rodeado de la gente que más quieres.</span>
-            </div>
 
-            <svg class="ticker__star ticker__star--gold" aria-hidden="true"><use href="#i-sparkle"></use></svg>
-
-            <div class="ticker__item">
-              <span class="ticker__word">Un 2027 LLeno de Logros</span>
-              <span class="ticker__desc">Que el año nuevo te traiga metas cumplidas, proyectos increíbles y motivos de sobra para seguir creciendo.</span>
-            </div>
-
-            <svg class="ticker__star ticker__star--coral" aria-hidden="true"><use href="#i-sparkle"></use></svg>
-            
-            <div class="ticker__item">
-              <span class="ticker__word">Por Todo lo Vivido</span>
-              <span class="ticker__desc">Gracias por el compañerismo, los recreos y cada momento que hizo de este ciclo algo imposible de olvidar.</span>
-            </div>
-
-            <svg class="ticker__star ticker__star--mint" aria-hidden="true"><use href="#i-sparkle"></use></svg>
-            
-            <div class="ticker__item">
-              <span class="ticker__word">Hasta el Próximo Año</span>
-              <span class="ticker__desc">Esto no es una despedida definitiva, solo es una pausa antes de volver a encontrarnos.</span>
-            </div>
-          
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title" data-reveal style="--d:70ms">
+              <span class="hero__line hero__line--accent"><em>Feliz Navidad Compañeros</em></span>
+            </h1>
+            <p class="hero__lead" data-reveal style="--d:160ms">
+              Gracias por tantas risas, por aguantar juntos las clases interminables y por hacer que los días se nos pasaran volando. Ojalá estas navidades nos mantengan cerca y el año que entra nos regale más historias para recordar.
+            </p>
           </div>
         </div>
-        <p class="sr-only">Noches de Paz y Alegría: Que esta Navidad llene tu casa de luz, buenos abrazos y mucha risa, siempre rodeado de la gente que más quieres. Un 2027 LLeno de Logros: Que el año nuevo te traiga metas cumplidas, proyectos increíbles y motivos de sobra para seguir creciendo. Por Todo lo Vivido: Gracias por el compañerismo, los recreos y cada momento que hizo de este ciclo algo imposible de olvidar. Hasta el Próximo Año: Esto no es una despedida definitiva, solo es una pausa antes de volver a encontrarnos.</p>
+
+        <!-- Cinta de mensajes: comparte pantalla con el hero y se mueve de lado al bajar -->
+        <div class="hero__ticker" id="cinta" role="region" aria-label="Mensajes navideños">
+          <div class="ticker__viewport" data-hscroll-viewport aria-hidden="true">
+            <div class="ticker__track" data-hscroll-track>
+
+              <div class="ticker__item">
+                <span class="ticker__word">Noches de Paz y Alegría</span>
+                <span class="ticker__desc">Que esta Navidad llene nuestra casa de luz, buenos abrazos y mucha risa, siempre rodeado de la gente que más quieres.</span>
+              </div>
+
+              <svg class="ticker__star ticker__star--gold" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+
+              <div class="ticker__item">
+                <span class="ticker__word">Un 2027 Lleno de Logros</span>
+                <span class="ticker__desc">Que el año nuevo nos traiga metas cumplidas, proyectos increíbles y motivos de sobra para seguir creciendo.</span>
+              </div>
+
+              <svg class="ticker__star ticker__star--coral" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+
+              <div class="ticker__item">
+                <span class="ticker__word">Por Todo lo Vivido</span>
+                <span class="ticker__desc">Gracias por el compañerismo, los recreos y cada momento que hizo de este ciclo algo imposible de olvidar.</span>
+              </div>
+
+              <svg class="ticker__star ticker__star--mint" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+
+              <div class="ticker__item">
+                <span class="ticker__word">Hasta el Próximo Año</span>
+                <span class="ticker__desc">Esto no es una despedida definitiva, solo es una pausa antes de volver a encontrarnos.</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <p class="sr-only">Noches de Paz y Alegría: Que esta Navidad llene tu casa de luz, buenos abrazos y mucha risa, siempre rodeado de la gente que más quieres. Un 2027 Lleno de Logros: Que el año nuevo te traiga metas cumplidas, proyectos increíbles y motivos de sobra para seguir creciendo. Por Todo lo Vivido: Gracias por el compañerismo, los recreos y cada momento que hizo de este ciclo algo imposible de olvidar. Hasta el Próximo Año: Esto no es una despedida definitiva, solo es una pausa antes de volver a encontrarnos.</p>
       </div>
     </section>
 
     <!-- 02 · Recuerdos -->
     <div class="memories" id="recuerdos" data-spy="recuerdos">
 
-      <section class="section memories__intro" aria-labelledby="recuerdos-title">
-        <div class="container">
-          <div class="section-head">
-            <div data-reveal>
-              <h2 class="section-title" id="recuerdos-title">Momentos que brillan más que las luces.</h2>
-            </div>
-            <div class="section-head__aside" data-reveal style="--d:120ms">
-              <p class="lead">Estas fotos son solo una muestra de todo lo que vivimos en clases y el orgullo de llegar juntos hasta aquí. Cada una guarda una historia que vale la pena volver a mirar.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Carpeta Grupo: el título y la fila avanzan juntos en horizontal mientras bajas -->
-      <section class="section--group" id="grupo" aria-labelledby="grupo-title">
+      <!-- Sección combinada: el encabezado y la fila de fotos del grupo avanzan juntos -->
+      <section class="section memories__intro" id="grupo" aria-labelledby="recuerdos-title">
         <div class="group-stage" data-hscroll="edges">
           <div class="group-sticky" data-hscroll-sticky>
+            <div class="container">
+              <div class="section-head">
+                <div data-reveal>
+                  <h2 class="section-title" id="recuerdos-title">Nuestro <em>Mejor Regalo</em></h2>
+                </div>
+                <div class="section-head__aside" data-reveal style="--d:120ms">
+                  <p class="lead">Estas fotos son solo una muestra de todo lo que hemos vivido en clase y el orgullo de llegar juntos hasta aquí.</p>
+                </div>
+              </div>
+            </div>
             <div class="group-carousel" id="group-carousel" role="region" aria-roledescription="galería horizontal" aria-label="Fotografías del grupo" data-hscroll-viewport>
               <div class="group-track" id="group-track" data-hscroll-track>
                 <!-- Tarjetas generadas por JS -->
@@ -268,7 +219,7 @@
         <div class="container">
           <header class="collection-head collection-head--class">
             <div data-reveal>
-              <h3 class="collection-title" id="companeros-title">Así se veía <em>nuestra clase.</em></h3>
+              <h3 class="collection-title" id="companeros-title">Así se veía <em>nuestra clase</em></h3>
               <p class="collection-sub">Exposiciones, prácticas, graduación y todo lo que pasó entre clase y clase.</p>
             </div>
           </header>

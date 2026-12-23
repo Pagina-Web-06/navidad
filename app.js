@@ -189,14 +189,6 @@
     }
   ];
 
-  // Color del punto que acompaña a la categoría en cada tarjeta de la galería de clase.
-  const CATEGORY_DOTS = {
-    exposiciones: 'gold',
-    equipo: 'blue',
-    graduacion: 'coral',
-    comunidad: 'mint'
-  };
-
   /* ------------------------------------------------------------------------
      2. UTILIDADES
      ------------------------------------------------------------------------ */
@@ -650,32 +642,28 @@
           '<span class="group-card__media">' +
             '<img class="group-card__img" data-fade src="' + photo.thumb + '" width="' + photo.width + '" height="' + photo.height + '" loading="eager" fetchpriority="low" decoding="async" alt="' + esc(photo.alt) + '">' +
             '<span class="group-card__shade" aria-hidden="true"></span>' +
-            '<span class="group-card__folder" aria-hidden="true">Grupo</span>' +
+            '<span class="group-card__open" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>' +
           '</span>' +
           '<span class="group-card__caption">' +
             '<span class="group-card__caption-text">' +
               '<span class="group-card__title">' + esc(photo.title) + '</span>' +
               '<span class="group-card__text">' + esc(photo.caption) + '</span>' +
             '</span>' +
-            '<span class="group-card__open" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>' +
           '</span>' +
         '</button>'
       );
     }
 
     function photoCardHTML(photo, itemIndex) {
-      const dot = CATEGORY_DOTS[photo.category] || 'gold';
       return (
         '<button class="photo-card" type="button" data-reveal data-photo-id="' + photo.id + '" ' +
         'style="--d:' + Math.min(itemIndex, 5) * 55 + 'ms" aria-label="Ampliar foto: ' + esc(photo.title) + '">' +
           '<span class="photo-card__media">' +
             '<img class="photo-card__img" data-fade src="' + photo.thumb + '" width="' + photo.width + '" height="' + photo.height + '" loading="lazy" decoding="async" alt="' + esc(photo.alt) + '">' +
             '<span class="photo-card__shade" aria-hidden="true"></span>' +
-            '<span class="photo-card__index" aria-hidden="true">' + pad2(photo.catalog) + '</span>' +
             '<span class="photo-card__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>' +
           '</span>' +
           '<span class="photo-card__body">' +
-            '<span class="photo-card__kicker"><i class="dot dot--' + dot + '" aria-hidden="true"></i>' + esc(photo.categoryLabel) + '</span>' +
             '<span class="photo-card__title">' + esc(photo.title) + '</span>' +
             '<span class="photo-card__text">' + esc(photo.caption) + '</span>' +
           '</span>' +
