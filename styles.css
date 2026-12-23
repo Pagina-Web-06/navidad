@@ -2340,7 +2340,7 @@ main { position: relative; z-index: 1; }
   .group-card__title { font-size: 1.25rem; line-height: 1.8; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
   .group-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); }
   .photo-card__body { padding: 1rem 1.25rem 0.95rem; }
-  .photo-card__title { font-size: 1.25rem; line-height: 1.14; min-height: calc(2 * 1.14em); margin-top: 0.5rem; letter-spacing: -0.022em; }
+  .photo-card__title { font-size: 1.25rem; line-height: 1.2; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
   .photo-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); margin-top: 0; }
 }
 
@@ -2357,7 +2357,7 @@ main { position: relative; z-index: 1; }
 /* Pantallas bajas (móvil en horizontal, portátiles pequeños): todo cabe en una pantalla */
 @media (max-height: 620px) {
   .ticker__sticky {
-    gap: 2rem;
+    gap: 8rem;
     padding-top: calc(var(--header-h) + 0.1rem);
     padding-bottom: 0.1rem;
   }
