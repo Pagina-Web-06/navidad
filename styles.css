@@ -1471,7 +1471,7 @@ main { position: relative; z-index: 1; }
    10. Galería de la carpeta Compañeros
    -------------------------------------------------------------------------- */
 .section--class { padding-top: clamp(1rem, 4.5vw, 4rem); padding-bottom: clamp(5.5rem, 10vw, 9.5rem); }
-.collection-head--class { margin-bottom: clamp(1.6rem, 3vw, 2.4rem); }
+.collection-head--class { margin-bottom: clamp(5rem, 3vw, 2.4rem); }
 
 /* Rejilla uniforme: todas las tarjetas miden lo mismo y el pie va debajo de la imagen */
 .photo-grid {
@@ -1556,6 +1556,7 @@ main { position: relative; z-index: 1; }
   display: flex;
   flex-direction: column;
   justify-content: center;
+  text-align: center;
   padding: clamp(0.95rem, 1.5vw, 1.3rem) clamp(0.95rem, 1.7vw, 1.45rem);
 }
 .photo-card__title {
@@ -2341,7 +2342,7 @@ main { position: relative; z-index: 1; }
   .group-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); }
   .photo-card__body { padding: 1rem 1.25rem 0.95rem; }
   .photo-card__title { font-size: 1.25rem; line-height: 1.2; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
-  .photo-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); margin-top: 0; }
+  .photo-card__text { font-size: 1rem; line-height: 1.6; min-height: calc(2 * 1.6em); margin-top: 0; font-family: "Times New Roman", Times, serif;}
 }
 
 @media (max-width: 360px) {
@@ -2357,7 +2358,7 @@ main { position: relative; z-index: 1; }
 /* Pantallas bajas (móvil en horizontal, portátiles pequeños): todo cabe en una pantalla */
 @media (max-height: 620px) {
   .ticker__sticky {
-    gap: 8rem;
+    gap: 5rem;
     padding-top: calc(var(--header-h) + 0.1rem);
     padding-bottom: 0.1rem;
   }
@@ -2381,7 +2382,7 @@ main { position: relative; z-index: 1; }
   .group-card__media { aspect-ratio: 16 / 9; }
   .group-card__caption { padding: 0rem 0.8rem 0.65rem; }
   .group-card__title { font-size: 1rem; min-height: 2.24em; }
-  .group-card__text { font-size: 0.72rem; line-height: 1.35; min-height: 1em;}
+  .group-card__text { font-size: 1rem; line-height: 1.35; min-height: 1em; font-family: "Times New Roman", Times, serif;}
   .group-card__open { width: 34px; height: 34px; right: 0.55rem; bottom: 0.55rem; }
 }
 
@@ -2398,7 +2399,7 @@ main { position: relative; z-index: 1; }
 /* En pantallas pequeñas la tarjeta del grupo mantiene siempre el tamaño completo de las de clase,
    aunque la pantalla sea baja: imagen 4/3 y pie con título y descripción como en Compañeros */
 @media (max-width: 620px) and (max-height: 620px) {
-  .group-sticky { gap: 1.5rem;}
+  .group-sticky { gap: 5rem;}
   .group-sticky .section-head { gap: 0.25rem 1.2rem; }
   .group-sticky .section-title { font-size: clamp(2.15rem, 4.3vw, 3.7rem);}
   .group-sticky .lead { font-size: 1rem; line-height: 1.5; font-family: "Times New Roman", Times, serif; margin-top: 0.8rem;}
