@@ -2524,7 +2524,7 @@ html.intro-open body { overflow: hidden; }
   .group-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); }
   .photo-card__body { padding: 1rem 1.25rem 0.95rem; }
   .photo-card__title { font-size: 1.25rem; line-height: 1.8; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
-  .photo-card__text { font-size: 1rem; line-height: 1; min-height: calc(2 * 1.6em); margin-top: 0; font-family: "Times New Roman", Times, serif;}
+  .photo-card__text { font-size: 1rem; line-height: 1.2; min-height: calc(2 * 1.6em); margin-top: 0; font-family: "Times New Roman", Times, serif;}
 }
 
 @media (max-width: 360px) {
@@ -2608,7 +2608,7 @@ html.intro-open body { overflow: hidden; }
 /* En teléfonos, sin importar el alto: el hero se ve más equilibrado, los mensajes de la cinta
    quedan bien separados (igual que en escritorio) y el grupo conserva su aire de 5rem */
 @media (max-width: 620px) {
-  .ticker__sticky { gap: 5rem; }
+  .ticker__sticky { gap: 7rem; }
   .hero__title { font-size: clamp(2.45rem, 11vw, 3.4rem); }
   .hero__lead { margin-top: 1.2rem; max-width: 46rem; font-size: 1rem; line-height: 1.5; }
   .hero__ticker { gap: 0.45rem; }
@@ -2619,8 +2619,8 @@ html.intro-open body { overflow: hidden; }
 
   /* En los teléfonos más cortos el espacio del grupo se reduce lo justo para que el título
      y la tarjeta no queden recortados dentro del panel fijo */
-  .group-sticky { gap: clamp(1.5rem, calc(100vh - 650px), 5rem); }
-  .group-sticky { gap: clamp(1.5rem, calc(100dvh - 650px), 5rem); }
+  .group-sticky { gap: clamp(1.5rem, calc(100vh - 650px), 3rem); }
+  .group-sticky { gap: clamp(1.5rem, calc(100dvh - 650px), 3rem); }
 }
 
 /* --------------------------------------------------------------------------
