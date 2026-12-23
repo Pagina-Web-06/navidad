@@ -2440,6 +2440,9 @@ html.intro-open body { overflow: hidden; }
 }
 
 @media (max-width: 620px) {
+  /* En teléfonos, sin importar el alto, el hero y la cinta mantienen el mismo aire de 5rem
+     que antes solo se aplicaba en pantallas bajas */
+  .ticker__sticky { gap: 5rem; }
   .photo-grid { grid-template-columns: 1fr; gap: 1.9rem; }
   /* En móvil las tarjetas de la clase aparecen de inmediato al entrar en pantalla, sin quedarse atrás */
   .photo-card__zoom { opacity: 0.9; transform: none; }
@@ -2603,6 +2606,14 @@ html.intro-open body { overflow: hidden; }
   .group-card__caption { padding: 1rem 1.25rem 0.95rem; }
   .group-card__title { font-size: 1.25rem; line-height: 1.14; min-height: calc(2 * 1.14em); margin-top: 0.5rem; letter-spacing: -0.022em; }
   .group-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); margin-top: 0.4rem; }
+}
+
+/* En teléfonos, el encabezado y las fotos del grupo mantienen el aire amplio de 5rem
+   sin importar el alto; solo en los teléfonos más cortos se reduce lo justo para que
+   el título y la tarjeta no queden recortados dentro del panel fijo */
+@media (max-width: 620px) {
+  .group-sticky { gap: clamp(1.5rem, calc(100vh - 650px), 5rem); }
+  .group-sticky { gap: clamp(1.5rem, calc(100dvh - 650px), 5rem); }
 }
 
 /* --------------------------------------------------------------------------
