@@ -32,9 +32,9 @@
    2. Tokens de diseño
    -------------------------------------------------------------------------- */
 :root {
-  /* Tipografía */
-  --font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Tipografía: todos los textos en Times New Roman */
+  --font-display: "Times New Roman", Times, serif;
+  --font-sans: "Times New Roman", Times, serif;
 
   /* Paleta: noche, bosque, marfil, coral, oro y menta */
   --bg: #06130f;
