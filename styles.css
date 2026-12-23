@@ -128,7 +128,7 @@ h1, h2, h3, h4 {
   text-wrap: balance;
   text-align: center;
 }
-p { text-wrap: pretty; }
+p { text-wrap: pretty; text-align:justify; }
 em { font-style: italic; }
 [hidden] { display: none !important; }
 
@@ -227,7 +227,6 @@ main { position: relative; z-index: 1; }
 }
 .section-title em {
   font-style: italic;
-  font-weight: 500;
   color: var(--gold);
   background: var(--grad-warm);
   -webkit-background-clip: text;
@@ -651,7 +650,6 @@ main { position: relative; z-index: 1; }
 .hero__line--accent { padding-bottom: 0.08em; margin-bottom: -0.04em; }
 .hero__line--accent em {
   font-style: italic;
-  font-weight: 500;
   color: var(--gold);
   background: var(--grad-warm);
   -webkit-background-clip: text;
@@ -667,6 +665,7 @@ main { position: relative; z-index: 1; }
   font-size: clamp(0.98rem, 1.2vw, 1.09rem);
   line-height: 1.72;
   color: var(--text-soft);
+  text-align: center;
   text-wrap: pretty;
 }
 
@@ -1275,7 +1274,6 @@ main { position: relative; z-index: 1; }
 }
 .collection-title em {
   font-style: italic;
-  font-weight: 500;
   color: var(--gold);
   background: var(--grad-warm);
   -webkit-background-clip: text;
@@ -1885,6 +1883,7 @@ main { position: relative; z-index: 1; }
   margin-top: 0.85rem;
   font-size: 0.92rem;
   line-height: 1.72;
+  text-align: center;
   color: var(--text-soft);
 }
 
@@ -1927,6 +1926,10 @@ main { position: relative; z-index: 1; }
   fill: currentColor;
   stroke: none;
 }
+/* Estos tres párrafos van centrados (el resto de párrafos conserva su regla general) */
+.closing__kicker,
+.closing__title,
+.closing__text { text-align: center; }
 .closing__kicker {
   font-size: 0.7rem;
   font-weight: 700;
@@ -2341,8 +2344,8 @@ main { position: relative; z-index: 1; }
   .group-card__title { font-size: 1.25rem; line-height: 1.8; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
   .group-card__text { font-size: 0.88rem; line-height: 1.6; min-height: calc(2 * 1.6em); }
   .photo-card__body { padding: 1rem 1.25rem 0.95rem; }
-  .photo-card__title { font-size: 1.25rem; line-height: 1.2; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
-  .photo-card__text { font-size: 1rem; line-height: 1.6; min-height: calc(2 * 1.6em); margin-top: 0; font-family: "Times New Roman", Times, serif;}
+  .photo-card__title { font-size: 1.25rem; line-height: 1.8; min-height: calc(2 * 1.14em); letter-spacing: -0.022em; }
+  .photo-card__text { font-size: 1rem; line-height: 1; min-height: calc(2 * 1.6em); margin-top: 0; font-family: "Times New Roman", Times, serif;}
 }
 
 @media (max-width: 360px) {
