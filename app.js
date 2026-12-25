@@ -112,7 +112,7 @@
     },
     {
       id: 'c07', catalog: 7, folder: 'clase', folderLabel: 'Compañeros', category: 'comunidad', categoryLabel: 'Nuestro equipo',
-      title: 'Diplomas en mano',
+      title: 'Certificados en mano',
       caption: 'El esfuerzo siempre encuentra su recompensa.',
       alt: 'Compañeros con uniforme azul muestran sus certificados durante un evento.',
       thumb: 'assets/img/clase/c07-thumb.webp', full: 'assets/img/clase/c07-full.webp', width: 1056, height: 941
