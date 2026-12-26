@@ -370,8 +370,8 @@ main:focus {
 }
 
 /* La página permanece oculta y sin barra de desplazamiento durante la portada y la estrella */
-.js html.is-intro,
-.js html.is-intro body {
+html.js.is-intro,
+html.js.is-intro body {
   height: 100vh;
   overflow: hidden !important;
   overscroll-behavior: none;
@@ -2643,6 +2643,17 @@ main:focus {
     font-size: 0.96rem;
   }
 
+  /* Estrella de apertura más fluida en teléfono: sin filtros pesados por frame */
+  .opening-star svg {
+    filter: none;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+  }
+
+  .opening-star::before {
+    will-change: transform, opacity;
+  }
+
   /* Cabecera compacta */
   .nav-shell {
     gap: 10px;
@@ -3201,6 +3212,13 @@ main:focus {
     flex-direction: column;
     justify-content: center;
     gap: 16px;
+  }
+
+  /* Bloque de marca centrado en pantalla, con su texto interno a la izquierda */
+  .brand--footer {
+    align-self: center;
+    justify-content: flex-start;
+    text-align: left;
   }
 
   .site-footer__credit {

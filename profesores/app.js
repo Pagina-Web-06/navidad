@@ -60,7 +60,7 @@
       shape: 'tall',
       position: '50% 22%',
       alt: 'Tres docentes sonriendo en una selfie dentro de una oficina.',
-      caption: 'Tres pausas que valen la pena: risas, anécdotas y un rato compartido.'
+      caption: 'Tres pausas que valen la pena las risas, anécdotas y un rato compartido.'
     },
     {
       id: 10,
@@ -76,7 +76,7 @@
       shape: 'tall',
       position: '50% 32%',
       alt: 'Selfie de tres docentes: un hombre con gorra roja y dos mujeres sonrientes.',
-      caption: 'La complicidad también se contagia: aquí, en versión selfie.'
+      caption: 'La complicidad también se contagia; aquí, en versión selfie.'
     },
     {
       id: 18,
@@ -100,7 +100,7 @@
       shape: 'wide',
       position: '50% 38%',
       alt: 'Grupo de nueve profesores posando juntos frente a la cámara.',
-      caption: 'Todo un equipo reunido: el respaldo que sentimos en cada clase.'
+      caption: 'Todo un equipo reunido, el respaldo que sentimos en cada clase.'
     },
     {
       id: 14,
@@ -132,7 +132,7 @@
       shape: 'tall',
       position: '50% 14%',
       alt: 'Docente con blusa estampada en tonos azules y verdes, sonriendo de pie.',
-      caption: 'Alegría de compartir: la foto habla por sí sola.'
+      caption: 'Alegría de compartir, la foto habla por sí sola.'
     },
     {
       id: 11,
@@ -140,7 +140,7 @@
       shape: 'tall',
       position: '50% 10%',
       alt: 'Docente con camisa azul claro, jeans y lentes, posando de pie.',
-      caption: 'Presencia y estilo propio: así se distingue quien disfruta lo que hace.'
+      caption: 'Presencia y estilo propio, así se distingue quien disfruta lo que hace.'
     },
     {
       id: 3,
@@ -172,7 +172,7 @@
       shape: 'square',
       position: '50% 8%',
       alt: 'Selfie de tres docentes: dos mujeres y un hombre con lentes, sonriendo.',
-      caption: 'Cercanía de equipo: la misma que llevan al aula cada día.'
+      caption: 'Cercanía de equipo, la misma que llevan al aula cada día.'
     }
   ];
 
