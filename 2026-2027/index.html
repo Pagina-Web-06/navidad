@@ -302,6 +302,7 @@
       margin: var(--s-5) 0 0; padding: var(--s-4) var(--s-4) var(--s-4) var(--s-5);
       border-left: 2px solid var(--gold-400); font: clamp(22px, 2.6vw, 28px)/1.35 var(--font-display); color: var(--gold-200);
       text-align: justify;
+      grid-column: 1 / -1; margin-top: 0; border-right: 2px solid var(--gold-400);
     }
     .letter__divider { display: flex; align-items: center; gap: var(--s-3); margin: var(--s-5) 0 0; color: var(--gold-400); }
     .letter__divider::before, .letter__divider::after { content: ""; flex: 1; height: 1px; background: rgba(245,192,79,.4); }
@@ -473,20 +474,20 @@
      <div class="letter__body reveal" data-delay="1">
       <span class="eyebrow">Un Mensaje para Ti</span>
       <h2 class="letter__title">Un Saludo de Fin de Año </h2>
-      <p>Quiero tomarme un momento para enviarte mis mejores deseos. Ha sido un año lleno de retos y aprendizajes que nos preparan para lo que viene. Deseo que esta Navidad te encuentre con salud, calma y rodeado de quienes más quieres. Que el próximo año te traiga nuevas oportunidades, alegría y el impulso para cumplir todo lo que te propongas.</p>
+      <p>Quiero tomarme un momento para enviarte mis mejores deseos. Ha sido un año lleno de retos y aprendizajes que nos preparan para lo que viene. </p>
+      <p>Deseo que esta Navidad te encuentre con salud, calma y rodeado de quienes más quieres. Que el próximo año te traiga nuevas oportunidades, alegría y el impulso para cumplir todo lo que te propongas.</p>
       <div class="letter__divider" aria-hidden="true">
        <svg class="icon">
         <use href="#i-snow" />
        </svg>
       </div>
-      <blockquote class="letter__quote">Al final, lo más valioso de estas fechas es saber que contamos con personas especiales en el camino, estemos cerca o lejos. Te envío un fuerte abrazo</blockquote>
-      <p class="letter__sign">Con cariño, Sheile Calvo</p>
      </div>
      <div class="letter__photo reveal" aria-hidden="true">
       <div class="letter__photo-img">
        <img src="arbol.png" alt="Árbol de Navidad" style="border-radius: 8%;">
       </div>
      </div>
+      <blockquote class="letter__quote">Al final, lo más valioso de estas fechas es saber que contamos con personas especiales en el camino, estemos cerca o lejos. Te envío un fuerte abrazo</blockquote>
     </div>
    </section>
    <!-- Deseos -->
