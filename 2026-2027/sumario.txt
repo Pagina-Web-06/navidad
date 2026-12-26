@@ -1,0 +1,11 @@
+Resumen de cambios en la carpeta 2026-2027:
+
+1. Árbol de Navidad (arbol.png): Colocado en la segunda sección (section#mensaje/letter) del HTML, al inicio de la sección, centrado con ancho máximo de 300px.
+
+2. Música: Se actualizó la etiqueta <audio> para que src="Payphone - Maroon 5.mp3" en lugar de music.wav, usando el archivo de música que realmente está en la carpeta.
+
+Archivo modificado: Feliz Navidad.html
+- Línea 416: Cambio de src="music.wav" a src="Payphone - Maroon 5.mp3"
+- Líneas 459-462: Nueva sección <div class="letter__tree"> con la imagen del árbol
+
+No se realizaron otros cambios além de lo solicitado.
