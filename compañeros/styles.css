@@ -88,7 +88,7 @@
 /* --------------------------------------------------------------------------
    3. Reset y base
    -------------------------------------------------------------------------- */
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 * { margin: 0; }
 
 html {
@@ -430,7 +430,9 @@ html.intro-open::-webkit-scrollbar-corner {
 }
 .intro__enter:hover { background: var(--gold-light); transform: translateY(-2px); }
 .intro__enter:active { transform: scale(0.97); }
+.intro__enter:focus:not(:focus-visible) { outline: none; }
 .intro__enter:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
+.intro, .intro__enter { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .intro__enter .icon { width: 18px; height: 18px; }
 .intro__note {
   margin-top: 0.9rem;
@@ -2504,6 +2506,11 @@ html.intro-open::-webkit-scrollbar-corner {
   .letter { padding-bottom: calc(var(--section-y) + var(--radius-xl) * 0.55); }
   .letter__meta { gap: 1rem 1.2rem; }
   .letter__stamp { width: 96px; }
+  /* Acordeón más fluido en teléfono: sin animar sombras ni filtros pesados */
+  .accordion__trigger { touch-action: manipulation; }
+  .accordion__item { transition: background 0.3s var(--ease-soft), border-color 0.3s, color 0.3s; }
+  .accordion__panel { transition: grid-template-rows 0.38s var(--ease-out); will-change: grid-template-rows; }
+  .accordion__content { min-height: 0; }
   .wish-card { padding: 1.25rem 1.15rem; }
   .wish-card__icon { width: 44px; height: 44px; border-radius: 14px; }
   .wish-card__icon .icon { width: 20px; height: 20px; }
@@ -2511,8 +2518,9 @@ html.intro-open::-webkit-scrollbar-corner {
   .closing { border-radius: var(--radius-md); padding-inline: 1.15rem; }
   .closing__actions { flex-direction: column; align-items: stretch; }
   .closing__actions .btn { width: 100%; }
-  .site-footer__inner { justify-content: center; text-align: center; }
-  .site-footer__note { order: 3; flex-basis: 100%; }
+  .site-footer__inner { justify-content: center; }
+  .brand--footer { justify-content: flex-start; text-align: left; }
+  .site-footer__note { order: 3; flex-basis: 100%; text-align: center; }
   .lightbox__shell { padding-inline: 0.75rem; }
   .lightbox__top { min-height: 58px; gap: 0.4rem; }
   .lightbox__category { display: none; }
@@ -2808,7 +2816,7 @@ html.intro-open::-webkit-scrollbar-corner {
   .letter__sign { font-size: 1.02rem; line-height: 1.45; }
   .letter__sign span { font-size: 0.76rem; }
   .accordion { gap: 0.6rem; }
-  .accordion__trigger { grid-template-columns: 1.6rem minmax(0, 1fr) 2rem; gap: 0.6rem; min-height: 64px; padding: 0.95rem 0.9rem; }
+  .accordion__trigger { grid-template-columns: 1.6rem minmax(0, 1fr) 2rem; gap: 0.6rem; min-height: 64px; padding: 0.95rem 0.9rem; touch-action: manipulation; }
   .accordion__num { font-size: 0.98rem; }
   .accordion__label { font-size: 1.06rem; line-height: 1.28; letter-spacing: -0.012em; }
   .accordion__icon { width: 32px; height: 32px; }
